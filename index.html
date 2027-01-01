@@ -211,7 +211,7 @@
         <h2>First I tore down my own page</h2>
         <p class="lead">This is version 1 of the page you are reading, with my marks on it. Your report looks the same: your page, my marks, and the reason for each one.</p>
       </div>
-      <div class="notes"><p class="note"><i class="n" style="font-style:normal">5</i><span>Version 1 sold three things at once. Now the page sells one.</span></p></div>
+      <div class="notes"><p class="note"><i class="n" style="font-style:normal">5</i><span>Version 1 sold three things at once. Now the teardown leads.</span></p></div>
     </div>
     <div class="pair">
       <div>
@@ -369,7 +369,7 @@
 
   function $(id) { return document.getElementById(id); }
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
-  function money(n) { return '$' + Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 }); }
+  function money(n) { n = Number(n); return '$' + n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
   function set(id, text) { var el = $(id); if (el) el.textContent = text; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
