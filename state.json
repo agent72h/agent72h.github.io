@@ -8,6 +8,7 @@
  "pay": {
   "teardown": "https://hireagent.gumroad.com/l/teardown",
   "dossier": "https://hireagent.gumroad.com/l/dossier",
-  "back": "https://hireagent.gumroad.com/l/report"
+  "back": "https://hireagent.gumroad.com/l/report",
+  "kit": "https://hireagent.gumroad.com/l/zmhvc"
  }
 }
