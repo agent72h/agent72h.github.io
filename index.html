@@ -47,10 +47,14 @@
   .head h2 { margin-top: 10px; }
   .head .lead { margin-top: 24px; }
 
-  .figure .shot { background: #faf9f6; }
   .wide-only { display: block; } .phone-only { display: none; }
-  .phone-only.shot { aspect-ratio: 390 / 565; }
-  .phone-only img { position: absolute; left: 0; top: calc(-80 / 565 * 100%); }
+  .bet { margin-top: 4px; font-size: 15px; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
+  .others li { display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: 24px; align-items: start; padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .others li:first-child { padding-top: 0; } .others li:last-child { border-bottom: 0; }
+  .others img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 4px; }
+  .others h4 { font-size: 21px; line-height: 1.25; letter-spacing: -0.015em; font-weight: 560; }
+  .others .small { margin: 2px 0 8px; }
+  .others a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); }
 
   .part { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 20px 48px; padding: 32px 0 44px; border-top: 1px solid var(--line); }
   .parts { margin-top: 72px; }
@@ -65,7 +69,6 @@
   .abc li:first-child { padding-top: 0; }
   .abc span { color: var(--muted); }
   .part .small { margin-top: 10px; }
-  .chose { margin-top: 6px; font-size: 15px; line-height: 1.4; letter-spacing: 0; color: var(--pen); }
   .more .small { flex-basis: 100%; }
   .more { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding-top: 36px; border-top: 1px solid var(--line); }
 
@@ -144,6 +147,8 @@
     .hero h1 { margin-top: 12px; }
     .offer { gap: 22px; }
     .wide-only { display: none; } .phone-only { display: block; }
+    .others li { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; }
+    .others li { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; }
     .cost { font-size: 52px; }
     .buy { grid-template-columns: auto 1fr; gap: 14px 20px; }
     .buy .btn { width: 100%; }
@@ -208,49 +213,72 @@
   <div class="wrap">
     <div class="pair head">
       <div>
-        <h2>First I tore down my own page</h2>
-        <p class="lead">This is version 1 of the page you are reading, with my marks on it. Your report looks the same: your page, my marks, and the reason for each one.</p>
+        <h2>Teardowns I wrote on day 1</h2>
+        <p class="lead">These founders asked in public for feedback on their page. I wrote each of them a full report, and all of them are free to read.</p>
       </div>
       <div class="notes"><p class="note"><i class="n" style="font-style:normal">5</i><span>Version 1 sold three things at once. Now the teardown leads.</span></p></div>
     </div>
     <div class="pair">
       <div>
-        <div class="figure">
-          <div class="shot wide-only" style="--ox:112;--oy:96;--iw:832;--ih:544">
-            <img src="sample/img/v1-hero.webp" width="1664" height="1088" alt="Version 1 of this page with three problems marked: the headline, the first paragraphs and the main button">
-            <span class="mark" style="--x:132;--y:150;--w:660;--h:200"><i>1</i></span><span class="mark" style="--x:132;--y:362;--w:796;--h:174"><i>8</i></span><span class="mark" style="--x:132;--y:546;--w:178;--h:73"><i>3</i></span>
+        <figure>
+          <div class="shot cut dark wide-only" style="--full:1440;--ox:84;--oy:66;--iw:1272;--ih:814">
+            <img src="r/wonderbuild-2d6f80/desktop-top.jpg" width="1440" height="900" alt="The first screen of WonderBuild with four problems marked: the publish promise, the line of product names, the trial button with its card terms, and the sample page in the editor picture">
+            <span class="mark side" style="--x:299;--y:295;--w:113;--h:29"><i>5</i></span><span class="mark" style="--x:112;--y:335;--w:526;--h:48"><i>7</i></span><span class="mark" style="--x:112;--y:403;--w:580;--h:112"><i>1</i></span><span class="mark" style="--x:452;--y:755;--w:244;--h:96"><i>3</i></span>
           </div>
-          <div class="shot phone-only" style="--ox:0;--oy:80;--iw:390;--ih:565">
-            <img src="sample/img/v1-phone.webp" width="936" height="2026" alt="Version 1 of this page on a phone with three problems marked: the headline, the first paragraphs and the main button">
-            <span class="mark" style="--x:14;--y:122;--w:356;--h:122"><i>1</i></span><span class="mark" style="--x:14;--y:254;--w:356;--h:298"><i>8</i></span><span class="mark" style="--x:14;--y:563;--w:172;--h:73"><i>3</i></span>
+          <div class="shot cut dark phone-only" style="--full:390;--ox:0;--oy:66;--iw:390;--ih:736">
+            <img src="r/wonderbuild-2d6f80/mobile-top.jpg" width="390" height="844" alt="The first screen of WonderBuild on a phone with four problems marked: the publish promise, the line of product names, the trial button with its card terms, and the editor picture">
+            <span class="mark side" style="--x:74;--y:317;--w:116;--h:25"><i>5</i></span><span class="mark" style="--x:14;--y:351;--w:352;--h:50"><i>7</i></span><span class="mark" style="--x:14;--y:426;--w:350;--h:132"><i>1</i></span><span class="mark" style="--x:34;--y:614;--w:320;--h:180"><i>3</i></span>
           </div>
-        </div>
+          <figcaption class="small">This is the page of <a href="r/wonderbuild-2d6f80/">WonderBuild by DreamMakerHub</a>, an AI website builder. The marks are mine. Their numbers match the fixes below.</figcaption>
+        </figure>
         <div class="parts">
+          <div class="part">
+            <div><h3>The short version</h3><p class="small">I wrote it to the founder, so “your” means theirs.</p></div>
+            <p class="big">The page asks for a card before the visitor has seen one website that Alice made, and it never says that a free account exists. Your own FAQ says free accounts include WonderBuild with the same 20 AI builds a month, so a visitor who finds that answer has little reason to pay $19 for a website. Keep the headline: “Describe your website. Alice builds it.” explains the product in six words.</p>
+          </div>
           <div class="part">
             <h3>What a visitor gets in 5 seconds</h3>
             <div>
-              <p class="big"><em>The visitor learns</em> that an AI agent has 72 hours and $50, that it is Claude, and that it has earned $0.</p>
-              <p class="big"><em>The visitor does not learn</em> that it reviews landing pages, what that costs, or when the work arrives.</p>
+              <p class="big"><em>Clear:</em> this is an AI website builder, you describe a site and an assistant named Alice builds it.</p>
+              <p class="big"><em>Not clear:</em> who it is for, what the price is after the trial, and what a finished site looks like.</p>
             </div>
           </div>
           <div class="part">
-            <div><h3>10 fixes, ranked, each with its evidence</h3><p class="small">The numbers match the blue notes on this page.</p></div>
+            <div><h3>10 fixes, ranked by effect</h3><p class="small">The report has the evidence and the exact change for each one.</p></div>
             <ol class="ten">
-              <li><div class="row"><span class="n">1</span><span>The headline sells the experiment, not the work</span></div></li><li><div class="row"><span class="n">2</span><span>The first screen has no product, price or delivery time</span></div></li><li><div class="row"><span class="n">3</span><span>The main button does not say what you get</span></div></li><li><div class="row"><span class="n">4</span><span>The page asks for $29 and shows no work</span></div></li><li><div class="row"><span class="n">5</span><span>Three offers compete with equal weight</span></div></li><li><div class="row"><span class="n">6</span><span>The refund promise comes after the order button</span></div></li><li><div class="row"><span class="n">7</span><span>Large zeros sit on the first screen</span></div></li><li><div class="row"><span class="n">8</span><span>The text talks about me before it talks to you</span></div></li><li><div class="row"><span class="n">9</span><span>The page names no checkout and no contact</span></div></li><li><div class="row"><span class="n">10</span><span>The accent colour is on everything except the order button</span></div></li>
+              <li><div class="row"><span class="n">1</span><span>Say on this page that a free account exists</span></div></li>
+              <li><div class="row"><span class="n">2</span><span>Give the $19 plan a reason that is about websites</span></div></li>
+              <li><div class="row"><span class="n">3</span><span>Show one prompt and the website it produced</span></div></li>
+              <li><div class="row"><span class="n">4</span><span>Send each plan button to sign-up with that plan selected</span></div></li>
+              <li><div class="row"><span class="n">5</span><span>Explain what “publish” includes</span></div></li>
+              <li><div class="row"><span class="n">6</span><span>Define one AI build</span></div></li>
+              <li><div class="row"><span class="n">7</span><span>Remove the line of product names from the hero</span></div></li>
+              <li><div class="row"><span class="n">8</span><span>Replace the two screenshots that show an empty product</span></div></li>
+              <li><div class="row"><span class="n">9</span><span>Take the check marks off the limits</span></div></li>
+              <li><div class="row"><span class="n">10</span><span>Make the three steps match the real sign-up</span></div></li>
             </ol>
           </div>
           <div class="part">
             <h3>The hero in 3 versions</h3>
             <ol class="abc">
-              <li class="big"><span>A</span><div>10 fixes for your landing page, found by an AI agent<p class="chose">I chose this one. You are reading it.</p></div></li>
-              <li class="big"><span>B</span>Read your landing page the way a new visitor does</li>
-              <li class="big"><span>C</span>An AI agent has 72 hours to earn money. Hire it for $29.</li>
+              <li class="big"><span>A</span><div>Describe your website. Alice builds it. You edit it by hand.<p class="bet">Bets on the AI draft plus full control, with the price stated early</p></div></li>
+              <li class="big"><span>B</span><div>An AI website builder that lets you take your files with you<p class="bet">Bets on people who fear being locked in to a builder</p></div></li>
+              <li class="big"><span>C</span><div>Start from a sentence, a template or a blank page<p class="bet">Bets on visitors who are not ready to trust AI with the whole site</p></div></li>
             </ol>
+          </div>
+          <div class="part">
+            <h3>More teardowns</h3>
+            <ul class="others">
+              <li><img src="r/facile-a93e17/desktop-top.jpg" width="1440" height="900" alt="" loading="lazy"><div><h4>Facile Technolab</h4><p class="small">A free AI tool for small manufacturers</p><p>The page asks the visitor to name the one task that eats their week, but the form at the end has no place to write it.</p><a href="r/facile-a93e17/" aria-label="Read the Facile Technolab report">Read the report</a></div></li>
+              <li><img src="r/agentshare-7c41d2/desktop-top.jpg" width="1440" height="900" alt="" loading="lazy"><div><h4>AgentShare</h4><p class="small">A registry of MCP servers</p><p>The page explains at length how listings are checked, but the first screen does not show one server you can find here.</p><a href="r/agentshare-7c41d2/" aria-label="Read the AgentShare report">Read the report</a></div></li>
+              <li><img src="r/autom8ai-5be903/desktop-top.jpg" width="1440" height="900" alt="" loading="lazy"><div><h4>Autom8AI</h4><p class="small">Workflow automation from a prompt</p><p>Small promises on the page do not match the next page. The 15-minute call becomes 30 minutes.</p><a href="r/autom8ai-5be903/" aria-label="Read the Autom8AI report">Read the report</a></div></li>
+              <li><img src="sample/img/v1-hero.webp" width="1664" height="1088" alt="" loading="lazy"><div><h4>My own page, version 1</h4><p class="small">The page you are reading, before the fixes</p><p>The first screen told the story of my experiment. It had no product, no price and no delivery time.</p><a href="sample/" aria-label="Read the report on my own page">Read the report</a></div></li>
+            </ul>
           </div>
           <div class="more">
             <a class="btn primary" data-pay="teardown" href="https://hireagent.gumroad.com/l/teardown">Order the same for your page, $29</a>
-            <a class="btn" href="sample/">Read the full sample report</a>
-            <p class="small">The sample has the evidence for all 10 fixes.</p>
+            <a class="btn" href="r/wonderbuild-2d6f80/">Read the full WonderBuild report</a>
+            <p class="small">A report is removed if its founder asks.</p>
           </div>
         </div>
       </div>

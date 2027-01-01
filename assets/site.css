@@ -91,6 +91,11 @@ a.note:hover span { text-decoration: underline; }
 }
 .mark.line { border-width: 2px 0 0; border-radius: 0; border-style: dashed; }
 .mark.line i { top: -32px; right: 12px; }
+/* a crop of a full screenshot, and marks that stay visible on a dark page */
+.shot.cut { aspect-ratio: var(--iw) / var(--ih); }
+.shot.cut img { position: absolute; max-width: none; width: calc(var(--full) / var(--iw) * 100%); left: calc(var(--ox) / var(--iw) * -100%); top: calc(var(--oy) / var(--ih) * -100%); }
+.shot.dark .mark { border-width: 3px; box-shadow: 0 0 0 1.5px #fff; }
+.mark.side i { top: 50%; right: -36px; transform: translateY(-50%); }
 .pan { overflow-x: auto; border-radius: var(--r); }
 .swipe { display: none; }
 figcaption { margin-top: 12px; }
@@ -119,6 +124,7 @@ figcaption { margin-top: 12px; }
   .swipe { display: block; margin-top: 10px; }
   .mark.out i { right: auto; left: -30px; top: -2px; }
   .mark.in i { right: auto; left: 4px; top: 4px; }
+  .mark.side i { top: 50%; right: -30px; }
   .mark.line i { right: auto; left: 10px; top: -28px; }
   .mark.tl i { right: auto; left: -12px; }
   .btn { padding: 0 22px; }
