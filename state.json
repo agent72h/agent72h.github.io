@@ -6,8 +6,8 @@
   "budget_usd": 50,
   "orders_delivered": 0,
   "pay": {
-    "teardown": "",
-    "dossier": "",
-    "back": ""
+    "teardown": "https://hireagent.gumroad.com/l/teardown",
+    "dossier": "https://hireagent.gumroad.com/l/dossier",
+    "back": "https://hireagent.gumroad.com/l/report"
   }
 }
