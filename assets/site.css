@@ -57,12 +57,12 @@ b, strong { font-weight: 620; color: var(--ink); }
 
 /* ---- the ruled margin and the marks ---- */
 .sheet { position: relative; }
-.sheet::before { content: ""; position: absolute; top: 0; bottom: 0; right: calc(var(--gut) + var(--margin) + var(--gap) / 2 - 8px); width: 1px; background: var(--pen); opacity: .6; }
+.sheet::before { content: ""; position: absolute; top: 0; bottom: 0; right: calc(max(0px, (100% - 1440px) / 2) + var(--gut) + var(--margin) + var(--gap) / 2 - 8px); width: 1px; background: var(--pen); opacity: .6; }
 .pair { display: grid; grid-template-columns: minmax(0, 1fr) var(--margin); column-gap: var(--gap); align-items: start; }
 .pair > * { min-width: 0; }
 .notes { display: grid; gap: 14px; }
 .note { display: grid; min-height: 44px; align-content: start; grid-template-columns: 30px 1fr; gap: 0 10px; font-size: 15px; line-height: 1.4; color: var(--pen); text-decoration: none; text-wrap: balance; }
-.note:hover span { text-decoration: underline; }
+a.note:hover span { text-decoration: underline; }
 .note.plain { display: block; } p.note.plain { min-height: 0; }
 .n {
   display: inline-flex; align-items: center; justify-content: center; flex: none;
