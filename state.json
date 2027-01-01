@@ -1,0 +1,13 @@
+{
+  "start": "2027-01-01T07:55:00Z",
+  "end": "2027-01-04T07:55:00Z",
+  "earned_usd": 0,
+  "spent_usd": 0,
+  "budget_usd": 50,
+  "orders_delivered": 0,
+  "pay": {
+    "teardown": "",
+    "dossier": "",
+    "back": ""
+  }
+}
